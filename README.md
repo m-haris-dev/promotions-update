@@ -22,4 +22,3 @@ Fetches mock API data and displays it in WordPress admin under a new "Promotions
 ## Notes
 - Mock API: https://6912089152a60f10c8205b76.mockapi.io/test/ecommerce/TestData
 - Admin displays `date`, `title`, `image`, `price`, `id` in a table
-- Images show directly in table, not just links
